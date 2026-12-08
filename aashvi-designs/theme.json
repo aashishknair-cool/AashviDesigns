@@ -1,0 +1,534 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{
+					"name": "Ivory",
+					"slug": "base",
+					"color": "#FAF6EE"
+				},
+				{
+					"name": "Ink",
+					"slug": "contrast",
+					"color": "#2A211B"
+				},
+				{
+					"name": "Sandal",
+					"slug": "accent-1",
+					"color": "#F1E7D3"
+				},
+				{
+					"name": "Line",
+					"slug": "accent-2",
+					"color": "#E3D6BE"
+				},
+				{
+					"name": "Maroon",
+					"slug": "accent-3",
+					"color": "#7A1F2B"
+				},
+				{
+					"name": "Ink muted",
+					"slug": "accent-4",
+					"color": "#6B5D50"
+				},
+				{
+					"name": "Ivory raised",
+					"slug": "accent-5",
+					"color": "#FFFDF8"
+				},
+				{
+					"name": "Soft line",
+					"slug": "accent-6",
+					"color": "color-mix(in srgb, currentColor 18%, transparent)"
+				},
+				{
+					"name": "Kasavu gold (decoration only)",
+					"slug": "gold",
+					"color": "#B8902F"
+				},
+				{
+					"name": "Kasavu gold text (on light)",
+					"slug": "gold-deep",
+					"color": "#7E611C"
+				},
+				{
+					"name": "Kasavu gold light (on dark)",
+					"slug": "gold-light",
+					"color": "#D9B45A"
+				},
+				{
+					"name": "Temple green",
+					"slug": "temple-green",
+					"color": "#1F4D3F"
+				},
+				{
+					"name": "Lotus (small tags only)",
+					"slug": "lotus",
+					"color": "#B4235A"
+				},
+				{
+					"name": "Maroon dark (hover)",
+					"slug": "maroon-deep",
+					"color": "#5E1621"
+				}
+			],
+			"gradients": [
+				{
+					"name": "Ivory to sandal",
+					"slug": "ivory-sandal",
+					"gradient": "linear-gradient(180deg, #FAF6EE 0%, #F1E7D3 100%)"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1280px"
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"spacingSizes": [
+				{
+					"name": "Tiny",
+					"size": "10px",
+					"slug": "20"
+				},
+				{
+					"name": "X-Small",
+					"size": "20px",
+					"slug": "30"
+				},
+				{
+					"name": "Small",
+					"size": "30px",
+					"slug": "40"
+				},
+				{
+					"name": "Regular",
+					"size": "clamp(30px, 5vw, 50px)",
+					"slug": "50"
+				},
+				{
+					"name": "Large",
+					"size": "clamp(40px, 7vw, 80px)",
+					"slug": "60"
+				},
+				{
+					"name": "X-Large",
+					"size": "clamp(56px, 8vw, 110px)",
+					"slug": "70"
+				},
+				{
+					"name": "XX-Large",
+					"size": "clamp(72px, 10vw, 150px)",
+					"slug": "80"
+				}
+			],
+			"units": [
+				"%",
+				"px",
+				"em",
+				"rem",
+				"vh",
+				"vw"
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"writingMode": true,
+			"fontFamilies": [
+				{
+					"name": "Cormorant Garamond (headings)",
+					"slug": "heading",
+					"fontFamily": "\"Cormorant Garamond\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/cormorant-garamond-latin-600-normal.woff2"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/cormorant-garamond-latin-500-italic.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Mulish (body)",
+					"slug": "body",
+					"fontFamily": "Mulish, system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Mulish",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/mulish-latin-400-normal.woff2"
+							]
+						},
+						{
+							"fontFamily": "Mulish",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/mulish-latin-700-normal.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Noto Serif Malayalam (accents)",
+					"slug": "malayalam",
+					"fontFamily": "\"Noto Serif Malayalam\", \"Cormorant Garamond\", serif",
+					"fontFace": [
+						{
+							"fontFamily": "Noto Serif Malayalam",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/noto-serif-malayalam-malayalam-500-normal.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Monospace",
+					"slug": "fira-code",
+					"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+				},
+				{
+					"name": "Body (legacy slug)",
+					"slug": "manrope",
+					"fontFamily": "Mulish, system-ui, sans-serif"
+				}
+			],
+			"fontSizes": [
+				{
+					"name": "Small",
+					"slug": "small",
+					"size": "0.875rem",
+					"fluid": false
+				},
+				{
+					"name": "Medium",
+					"slug": "medium",
+					"size": "1rem",
+					"fluid": {
+						"min": "1rem",
+						"max": "1.0625rem"
+					}
+				},
+				{
+					"name": "Large",
+					"slug": "large",
+					"size": "1.2rem",
+					"fluid": {
+						"min": "1.125rem",
+						"max": "1.3rem"
+					}
+				},
+				{
+					"name": "Extra Large",
+					"slug": "x-large",
+					"size": "1.75rem",
+					"fluid": {
+						"min": "1.375rem",
+						"max": "1.875rem"
+					}
+				},
+				{
+					"name": "Extra Extra Large",
+					"slug": "xx-large",
+					"size": "2.25rem",
+					"fluid": {
+						"min": "1.875rem",
+						"max": "2.5rem"
+					}
+				},
+				{
+					"name": "Display",
+					"slug": "display",
+					"size": "3.25rem",
+					"fluid": {
+						"min": "2.5rem",
+						"max": "3.5rem"
+					}
+				}
+			]
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		},
+		"spacing": {
+			"blockGap": "1.25rem",
+			"padding": {
+				"left": "var:preset|spacing|50",
+				"right": "var:preset|spacing|50"
+			}
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|body",
+			"fontSize": "var:preset|font-size|medium",
+			"fontWeight": "400",
+			"letterSpacing": "0",
+			"lineHeight": "1.625"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "var:preset|color|contrast"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "600",
+					"letterSpacing": "0",
+					"lineHeight": "1.15"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var:preset|font-size|display"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var:preset|font-size|xx-large"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var:preset|font-size|x-large"
+				}
+			},
+			"h4": {
+				"typography": {
+					"fontSize": "var:preset|font-size|large"
+				}
+			},
+			"h5": {
+				"typography": {
+					"fontSize": "var:preset|font-size|medium",
+					"fontWeight": "600"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "600"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var:preset|color|accent-3"
+				},
+				"typography": {
+					"textDecoration": "underline"
+				},
+				":hover": {
+					"color": {
+						"text": "var:preset|color|maroon-deep"
+					},
+					"typography": {
+						"textDecoration": "none"
+					}
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "2px",
+					"width": "0",
+					"style": "none"
+				},
+				"color": {
+					"background": "var:preset|color|accent-3",
+					"text": "var:preset|color|base"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.9rem",
+						"bottom": "0.9rem",
+						"left": "1.75rem",
+						"right": "1.75rem"
+					}
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|body",
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "700",
+					"letterSpacing": "0.08em",
+					"lineHeight": "1.2",
+					"textTransform": "uppercase"
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|maroon-deep",
+						"text": "var:preset|color|base"
+					}
+				},
+				":focus": {
+					"outline": {
+						"color": "var:preset|color|gold",
+						"offset": "3px",
+						"style": "solid",
+						"width": "2px"
+					}
+				}
+			},
+			"caption": {
+				"color": {
+					"text": "var:preset|color|accent-4"
+				},
+				"typography": {
+					"fontSize": "var:preset|font-size|small"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontSize": "var:preset|font-size|x-large",
+					"fontWeight": "600",
+					"letterSpacing": "0.04em"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var:preset|color|accent-3"
+						},
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/site-tagline": {
+				"color": {
+					"text": "var:preset|color|gold-deep"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontSize": "var:preset|font-size|medium",
+					"fontStyle": "italic"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "500",
+					"letterSpacing": "0.12em",
+					"textTransform": "uppercase"
+				},
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						},
+						":hover": {
+							"typography": {
+								"textDecoration": "underline"
+							}
+						}
+					}
+				}
+			},
+			"core/button": {
+				"variations": {
+					"outline": {
+						"border": {
+							"color": "currentColor",
+							"width": "1px",
+							"style": "solid"
+						},
+						"color": {
+							"background": "transparent",
+							"text": "currentColor"
+						},
+						"spacing": {
+							"padding": {
+								"top": "calc(0.95rem - 1px)",
+								"bottom": "calc(0.95rem - 1px)",
+								"left": "calc(2rem - 1px)",
+								"right": "calc(2rem - 1px)"
+							}
+						}
+					}
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var:preset|color|gold"
+				},
+				"border": {
+					"width": "1px"
+				}
+			},
+			"core/quote": {
+				"border": {
+					"color": "var:preset|color|gold",
+					"style": "solid",
+					"width": "0 0 0 2px"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontSize": "var:preset|font-size|x-large",
+					"fontStyle": "italic",
+					"lineHeight": "1.35"
+				}
+			},
+			"core/code": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|fira-code"
+				}
+			},
+			"core/post-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "500"
+				}
+			},
+			"woocommerce/product-price": {
+				"color": {
+					"text": "var:preset|color|contrast"
+				},
+				"typography": {
+					"fontWeight": "700"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"area": "header",
+			"name": "header",
+			"title": "Header"
+		},
+		{
+			"area": "footer",
+			"name": "footer",
+			"title": "Footer"
+		}
+	]
+}

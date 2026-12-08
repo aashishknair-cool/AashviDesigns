@@ -1,0 +1,395 @@
+/*
+ * Aashvi Designs: visual details that theme.json cannot express.
+ * Colours come from the palette variables, so changes made in
+ * Appearance > Editor > Styles flow through here too.
+ */
+
+:root {
+	--aashvi-gold: var(--wp--preset--color--gold, #B38B4D);
+	--aashvi-gold-light: var(--wp--preset--color--gold-light, #D9BC82);
+	--aashvi-maroon: var(--wp--preset--color--accent-3, #6E1A2B);
+	--aashvi-maroon-deep: var(--wp--preset--color--maroon-deep, #5E1621);
+	--aashvi-green: var(--wp--preset--color--temple-green, #1F4D3F);
+	--aashvi-shadow-card: 0 1px 2px rgba(42,33,27,.06), 0 8px 24px rgba(42,33,27,.06);
+	--aashvi-ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* ---------- Typography helpers ---------- */
+
+.is-style-aashvi-eyebrow {
+	font-size: 0.75rem !important;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	line-height: 1.35;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--gold-deep, #7E611C);
+	margin-bottom: 0.25rem !important;
+}
+.has-text-color.is-style-aashvi-eyebrow { color: inherit; }
+.is-style-aashvi-eyebrow.has-gold-light-color { color: var(--aashvi-gold-light) !important; }
+
+h1, h2, h3, .wp-block-heading { text-wrap: balance; }
+
+/* Gold ornament divider: line, diamond, line */
+.wp-block-separator.is-style-aashvi-ornament {
+	border: 0 !important;
+	background: none !important;
+	height: 14px;
+	width: 160px;
+	max-width: 60%;
+	margin-left: auto !important;
+	margin-right: auto !important;
+	opacity: 1;
+	background-image:
+		linear-gradient(var(--aashvi-gold), var(--aashvi-gold)),
+		linear-gradient(var(--aashvi-gold), var(--aashvi-gold)) !important;
+	background-size: calc(50% - 14px) 1px, calc(50% - 14px) 1px !important;
+	background-position: left center, right center !important;
+	background-repeat: no-repeat !important;
+	position: relative;
+}
+.wp-block-separator.is-style-aashvi-ornament::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 8px;
+	height: 8px;
+	border: 1px solid var(--aashvi-gold);
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+/* Kasavu border: one solid gold band with a thin gold line above and below */
+.wp-block-separator.is-style-aashvi-kasavu-border {
+	border: 0 !important;
+	height: 22px;
+	opacity: 1;
+	margin-top: 0 !important;
+	margin-bottom: 0 !important;
+	max-width: none;
+	background:
+		linear-gradient(var(--aashvi-gold), var(--aashvi-gold)) 0 0 / 100% 2px no-repeat,
+		linear-gradient(var(--aashvi-gold), var(--aashvi-gold)) 0 6px / 100% 10px no-repeat,
+		linear-gradient(var(--aashvi-gold), var(--aashvi-gold)) 0 20px / 100% 2px no-repeat !important;
+}
+
+/* Malayalam accent: short words only, always with an English meaning */
+.is-style-aashvi-malayalam {
+	font-family: var(--wp--preset--font-family--malayalam);
+	font-size: 1.25rem;
+	font-weight: 500;
+	line-height: 1.6;
+}
+.aashvi-ml-meaning {
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	margin-left: 0.6em;
+	vertical-align: middle;
+}
+
+/* Kasavu-style double gold border on a Group */
+.wp-block-group.is-style-aashvi-kasavu {
+	border: 1px solid var(--aashvi-gold-light);
+	outline: 1px solid color-mix(in srgb, var(--aashvi-gold-light) 55%, transparent);
+	outline-offset: 6px;
+}
+
+/* Gold frame on an Image */
+.wp-block-image.is-style-aashvi-framed img {
+	box-shadow: 0 0 0 1px var(--aashvi-gold), 14px 14px 0 0 color-mix(in srgb, var(--aashvi-gold) 35%, transparent);
+}
+
+/* Placeholder text the owner must replace: visible but clearly marked */
+.aashvi-placeholder {
+	opacity: .75;
+	font-style: italic;
+}
+
+/* ---------- Header ---------- */
+
+.aashvi-announcement p { margin: 0; }
+
+.aashvi-header {
+	position: relative;
+	z-index: 20;
+}
+.aashvi-header__top > * { flex: 1 1 0; }
+.aashvi-header__brand { flex: 0 1 auto !important; text-align: center; }
+.aashvi-header__brand .wp-block-site-title { margin: 0; line-height: 1.1; }
+.aashvi-header__brand .wp-block-site-title a { color: var(--aashvi-maroon); }
+.aashvi-header__logo { margin: 0 !important; }
+.aashvi-header__logo img { height: auto; min-width: 160px; }
+.aashvi-header__wordmark { display: none; }
+.aashvi-header__nav {
+	border-top: 1px solid color-mix(in srgb, var(--aashvi-gold) 35%, transparent);
+	margin-top: var(--wp--preset--spacing--30) !important;
+}
+.aashvi-header .wp-block-navigation a:hover,
+.aashvi-header .wp-block-navigation a:focus { color: var(--aashvi-maroon); }
+.aashvi-header .wp-block-navigation .current-menu-item > a { color: var(--aashvi-maroon); }
+.aashvi-header .wp-block-search__button {
+	background: transparent;
+	color: currentColor;
+	border: 0;
+	padding: 0.4rem;
+}
+.aashvi-header .wc-block-mini-cart__button,
+.aashvi-header .wc-block-customer-account a { color: var(--wp--preset--color--contrast); }
+.aashvi-header .wc-block-mini-cart__badge {
+	background: var(--aashvi-maroon);
+	color: var(--wp--preset--color--base);
+	border-color: var(--wp--preset--color--base);
+}
+
+@media (min-width: 782px) {
+	.aashvi-header { position: sticky; top: 0; }
+	.admin-bar .aashvi-header { top: 32px; }
+}
+
+@media (max-width: 599px) {
+	/* On phones (where WordPress shows the menu icon): menu icon left, logo centre, account and bag right, all on one line */
+	.aashvi-header__top { position: relative; }
+	.aashvi-header__nav {
+		position: absolute;
+		top: var(--wp--preset--spacing--30);
+		left: var(--wp--style--root--padding-left, 20px);
+		border-top: 0;
+		margin: 0 !important;
+		padding: 0 !important;
+		width: auto !important;
+	}
+	.aashvi-header__left { padding-left: 44px; }
+	/* Brand kit: full logo on desktop, wordmark on mobile */
+	.aashvi-header__logo { display: none; }
+	.aashvi-header__wordmark { display: block; font-size: 1.45rem !important; }
+	.aashvi-header { padding-bottom: var(--wp--preset--spacing--30) !important; }
+}
+
+/* ---------- Hero ---------- */
+
+.aashvi-hero h1 {
+	letter-spacing: 0.01em;
+	margin-top: 0.4rem;
+	margin-bottom: 1rem;
+}
+.aashvi-hero .wp-block-cover__inner-container { width: 100%; }
+.aashvi-hero h1 { color: var(--wp--preset--color--contrast); }
+@media (max-width: 781px) {
+	/* Keep text readable over the artwork or photo on small screens */
+	.aashvi-hero .wp-block-cover__inner-container > .wp-block-group {
+		background: color-mix(in srgb, var(--wp--preset--color--base) 88%, transparent);
+		padding: var(--wp--preset--spacing--40);
+	}
+}
+.aashvi-btn-gold .wp-block-button__link:hover {
+	background: var(--wp--preset--color--base) !important;
+	color: var(--aashvi-maroon-deep) !important;
+}
+
+/* ---------- Trust strip ---------- */
+
+.aashvi-trust h3 { margin-bottom: 0.2rem; }
+.aashvi-trust p { margin-top: 0; }
+@media (min-width: 782px) {
+	.aashvi-trust .wp-block-column + .wp-block-column {
+		border-left: 1px solid color-mix(in srgb, var(--aashvi-gold) 40%, transparent);
+	}
+}
+
+/* ---------- Collection cards ---------- */
+
+.aashvi-collection-card {
+	overflow: hidden;
+	border-radius: 0;
+}
+.aashvi-collection-card .wp-block-cover__image-background {
+	transition: transform .8s var(--aashvi-ease);
+}
+.aashvi-collection-card:hover .wp-block-cover__image-background,
+.aashvi-collection-card:focus-within .wp-block-cover__image-background {
+	transform: scale(1.05);
+}
+.aashvi-collection-card::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, transparent 45%, rgba(42, 33, 27, .68) 100%);
+	pointer-events: none;
+	z-index: 0;
+}
+.aashvi-collection-card .wp-block-cover__inner-container { z-index: 1; }
+.aashvi-collection-card h3 { margin-bottom: 0.15rem; }
+.aashvi-collection-card h3 a {
+	color: inherit;
+	text-decoration: none;
+}
+/* Whole card is clickable through the heading link */
+.aashvi-collection-card h3 a::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+}
+.aashvi-collection-card h3 a:focus-visible { outline: none; }
+.aashvi-collection-card:focus-within { outline: 2px solid var(--aashvi-gold); outline-offset: 3px; }
+
+/* ---------- Product cards (homepage, shop, categories) ---------- */
+
+.wc-block-product-template .wc-block-components-product-image,
+.wp-block-woocommerce-product-template .wc-block-components-product-image {
+	overflow: hidden;
+	background: var(--wp--preset--color--accent-5);
+}
+.wc-block-product-template .wc-block-components-product-image img,
+.wp-block-woocommerce-product-template .wc-block-components-product-image img {
+	transition: transform .7s var(--aashvi-ease);
+}
+.wc-block-product { transition: box-shadow .25s var(--aashvi-ease); }
+.wc-block-product:hover { box-shadow: var(--aashvi-shadow-card); }
+.wc-block-product:hover .wc-block-components-product-image img {
+	transform: scale(1.03);
+}
+.wc-block-components-product-image, .wc-block-components-product-image img { border-radius: 0 !important; }
+.wc-block-product .wp-block-post-title { font-size: 1.25rem !important; font-weight: 600; }
+.wc-block-product .wc-block-components-product-price { font-weight: 700; color: var(--wp--preset--color--contrast); }
+.wc-block-product .wp-block-post-title a {
+	color: var(--wp--preset--color--contrast);
+	text-decoration: none;
+}
+.wc-block-product .wp-block-post-title a:hover { color: var(--aashvi-maroon); }
+.wc-block-product .wc-block-components-product-price del {
+	color: var(--wp--preset--color--accent-4);
+	font-weight: 400;
+	margin-right: .35em;
+}
+.wc-block-product .wc-block-components-product-price ins { text-decoration: none; }
+
+/* Sale and stock badges */
+.wc-block-components-product-sale-badge {
+	background: var(--wp--preset--color--lotus, #B4235A) !important;
+	color: var(--wp--preset--color--base) !important;
+	border: 0 !important;
+	border-radius: 999px !important;
+	font-size: .7rem !important;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	padding: .35rem .7rem !important;
+}
+
+/* Add to cart buttons inside product cards: quiet outline that fills on hover */
+.wc-block-product .wp-block-button__link,
+.wc-block-product .wc-block-components-product-button__button {
+	background: transparent !important;
+	color: var(--aashvi-maroon) !important;
+	box-shadow: inset 0 0 0 1px var(--aashvi-maroon);
+	padding: .7rem 1.25rem !important;
+	font-size: .75rem !important;
+}
+.wc-block-product .wp-block-button__link:hover,
+.wc-block-product .wc-block-components-product-button__button:hover {
+	background: var(--aashvi-maroon) !important;
+	color: var(--wp--preset--color--base) !important;
+}
+
+/* ---------- WooCommerce general ---------- */
+
+.wc-block-components-button:not(.is-link),
+.wc-block-cart__submit-button,
+.wc-block-components-checkout-place-order-button {
+	border-radius: 2px;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+}
+.woocommerce-store-notice,
+p.demo_store {
+	background: var(--aashvi-maroon) !important;
+	color: var(--wp--preset--color--base) !important;
+}
+.wp-block-woocommerce-product-details .wc-tabs li a,
+.woocommerce-tabs .wc-tabs li a { font-weight: 500; letter-spacing: .06em; }
+.aashvi-saree-details h3 {
+	font-size: var(--wp--preset--font-size--large);
+	margin-top: 1.25rem;
+	margin-bottom: .25rem;
+}
+
+/* ---------- WhatsApp ---------- */
+
+.aashvi-wa-enquiry { margin-top: 1rem; }
+.aashvi-wa-enquiry__button,
+.aashvi-btn-whatsapp .wp-block-button__link {
+	display: inline-flex;
+	align-items: center;
+	gap: .55rem;
+	padding: .85rem 1.6rem;
+	border: 1px solid var(--aashvi-green);
+	color: var(--aashvi-green);
+	background: transparent;
+	text-decoration: none;
+	font-size: .8rem;
+	font-weight: 500;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+	border-radius: 2px;
+	transition: background-color .2s, color .2s;
+}
+.aashvi-wa-enquiry__button:hover,
+.aashvi-wa-enquiry__button:focus,
+.aashvi-btn-whatsapp .wp-block-button__link:hover {
+	background: var(--aashvi-green);
+	color: #fff;
+}
+.aashvi-btn-whatsapp .wp-block-button__link { background: var(--aashvi-green); color: #fff; }
+.aashvi-btn-whatsapp .wp-block-button__link:hover { background: #173B30; }
+
+.aashvi-wa-float {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+	z-index: 999;
+	width: 54px;
+	height: 54px;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+	background: var(--aashvi-green);
+	color: #fff;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, .22);
+	transition: transform .2s var(--aashvi-ease);
+}
+.aashvi-wa-float:hover,
+.aashvi-wa-float:focus { transform: translateY(-2px); color: #fff; }
+.aashvi-wa-float .aashvi-wa-icon { width: 28px; height: 28px; }
+
+/* ---------- Footer ---------- */
+
+.aashvi-footer .aashvi-footer__heading {
+	font-family: var(--wp--preset--font-family--body);
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	font-weight: 700;
+}
+.aashvi-footer .aashvi-footer__links {
+	list-style: none;
+	padding-left: 0;
+	line-height: 2.1;
+}
+.aashvi-footer a { color: var(--wp--preset--color--contrast); text-decoration: none; }
+.aashvi-footer a:hover { color: var(--aashvi-maroon); text-decoration: underline; }
+.aashvi-footer .wp-block-site-title { font-size: var(--wp--preset--font-size--x-large); }
+
+/* ---------- Accessibility & motion ---------- */
+
+:where(a, button, input, select, textarea):focus-visible {
+	outline: 2px solid var(--aashvi-gold);
+	outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		transition-duration: .01ms !important;
+		animation-duration: .01ms !important;
+	}
+}

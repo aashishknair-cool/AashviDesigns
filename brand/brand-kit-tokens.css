@@ -1,0 +1,103 @@
+/* Aashvi Designs — generated from tokens.json */
+:root, [data-theme="ivory"] {
+  --ivory: #faf6ee; /* Page background. The colour of an unbleached Kuthampully cotton body. */
+  --ivory-raised: #fffdf8; /* Product cards, forms and the checkout panel, set on ivory. */
+  --sandal: #f1e7d3; /* Soft section bands, the footer and image placeholders. Never a text colour. */
+  --line: #e3d6be; /* Hairline dividers and input borders on ivory or sandal. */
+  --ink: #2a211b; /* Headings and body text on ivory, ivory-raised and sandal (14.6:1 on ivory). */
+  --ink-muted: #6b5d50; /* Secondary text such as fabric details, captions and delivery notes, on ivory or sandal (5.9:1). */
+  --kasavu-gold: #b8902f; /* Decoration only: border stripes, rules, icons, the underline on active links. Too light for text on ivory (2.8:1). */
+  --kasavu-gold-text: #7e611c; /* Gold when it has to be readable: eyebrow labels and small prices on ivory (5.4:1). */
+  --kasavu-gold-light: #d9b45a; /* Gold text and rules on maroon or temple green, such as the festive banner (5.2:1 on maroon). */
+  --maroon: #7a1f2b; /* The primary colour: 'Add to cart' and 'Buy now' buttons, the announcement bar and sale ribbons. Use once per view for the main action. */
+  --temple-green: #1f4d3f; /* The second Kerala tone: the WhatsApp order button, trust badges and the Set Mundu & Dhoti collection. */
+  --on-dark: #faf6ee; /* Text on maroon (9.5:1) or temple green (8.9:1). */
+  --lotus: #b4235a; /* Taken from the logo's pink. Accent only: 'New', 'Onam edit' tags and festive highlights. Never a large area, never a button. */
+  --shadow-card: 0 1px 2px rgba(42,33,27,0.06), 0 8px 24px rgba(42,33,27,0.06); /* Product card hover. Prefer hairlines in the line colour to shadows. */
+}
+:root {
+  --space-1: 4px; /* Gap between an icon and its label. */
+  --space-2: 8px; /* Gap between price and product name; tag padding. */
+  --space-4: 16px; /* Card padding and mobile page margins. */
+  --space-6: 24px; /* Gap between product cards in the grid. */
+  --space-10: 40px; /* Desktop page margins and space inside banners. */
+  --space-16: 64px; /* Space between homepage sections. */
+  --radius-none: 0px; /* Product photos and banners: square edges, like a folded saree. */
+  --radius-sm: 2px; /* Buttons, inputs and cards. Barely softened, still tailored. */
+  --radius-pill: 999px; /* Small tags only ('New', 'Handloom'). */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Mulish", system-ui, sans-serif;
+  --font-malayalam: "Noto Serif Malayalam", "Cormorant Garamond", serif;
+  --text-hero: 600 56px/60px var(--font-display);
+  --text-h1: 600 40px/46px var(--font-display);
+  --text-h2: 600 30px/36px var(--font-display);
+  --text-h3: 600 22px/28px var(--font-display);
+  --text-body: 400 16px/26px var(--font-body);
+  --text-small: 400 14px/22px var(--font-body);
+  --text-eyebrow: 700 12px/16px var(--font-body);
+  --text-price: 700 18px/24px var(--font-body);
+  --text-ml-accent: 500 20px/32px var(--font-malayalam);
+}
+.hero {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 60px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 46px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+.price {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.ml-accent {
+  font-family: var(--font-malayalam);
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
