@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AASHVI_VERSION', '1.1.0' );
+define( 'AASHVI_VERSION', '1.1.1' );
 define( 'AASHVI_DIR', get_stylesheet_directory() );
 define( 'AASHVI_URI', get_stylesheet_directory_uri() );
 
@@ -122,3 +122,23 @@ function aashvi_preload_fonts() {
 	}
 }
 add_action( 'wp_head', 'aashvi_preload_fonts', 1 );
+
+/**
+ * WooCommerce auto-inserts ("hooks") an account icon and mini-cart after
+ * every Navigation block in a header. Our header pattern already places both
+ * beside the logo, so stop the duplicates appearing inside the menu.
+ *
+ * @param string[] $hooked_blocks Block types hooked at this position.
+ * @param string   $position      before, after, first_child or last_child.
+ * @param string   $anchor_block  Block type the hooks attach to.
+ * @return string[]
+ */
+function aashvi_remove_hooked_nav_blocks( $hooked_blocks, $position, $anchor_block ) {
+	if ( 'core/navigation' !== $anchor_block ) {
+		return $hooked_blocks;
+	}
+	return array_values(
+		array_diff( $hooked_blocks, array( 'woocommerce/customer-account', 'woocommerce/mini-cart' ) )
+	);
+}
+add_filter( 'hooked_block_types', 'aashvi_remove_hooked_nav_blocks', 20, 3 );
